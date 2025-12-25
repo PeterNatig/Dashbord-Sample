@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>لوحة التحكم - نظام الخدمات الرقمية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <aside class="sidebar" id="sidebar">
+      <div class="logo">
+        <h2><i class="fas fa-rocket"></i> متجر الخدمات</h2>
+        <p>لوحة التحكم الإدارية</p>
+      </div>
+
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="#" class="nav-link active" data-page="dashboard">
+            <i class="fas fa-home"></i>
+            <span>لوحة التحكم</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" data-page="followers">
+            <i class="fas fa-users"></i>
+            <span>خدمات المتابعين</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" data-page="subscriptions">
+            <i class="fas fa-box"></i>
+            <span>اشتراكات البرامج</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" data-page="social-media">
+            <i class="fas fa-palette"></i>
+            <span>خدمات السوشيال ميديا</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" data-page="affiliate">
+            <i class="fas fa-handshake"></i>
+            <span>نظام الوسيط</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" data-page="analytics">
+            <i class="fas fa-chart-line"></i>
+            <span>التحليلات</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" data-page="settings">
+            <i class="fas fa-cog"></i>
+            <span>الإعدادات</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <header class="header" id="header">
+      <div class="header-right">
+        <button class="menu-toggle" id="menuToggle">
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <div class="search-bar">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="ابحث عن خدمة، عميل، أو طلب..." />
+        </div>
+      </div>
+
+      <div class="header-left">
+        <div class="notification-icon">
+          <i class="fas fa-bell"></i>
+          <span class="notification-badge">5</span>
+        </div>
+
+        <div class="user-profile">
+          <div class="user-info">
+            <span>سيد</span>
+            <div class="user-avatar">S</div>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content" id="mainContent">
+      <div class="page-content active" id="dashboard-page">
+        <div class="page-title">
+          <h1>مرحباً بك في لوحة التحكم 👋</h1>
+          <p>نظرة عامة على أداء المتجر والخدمات</p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-header">
+              <div class="stat-icon blue">
+                <i class="fas fa-dollar-sign"></i>
+              </div>
+              <div class="stat-change positive">
+                <i class="fas fa-arrow-up"></i> 12.5%
+              </div>
+            </div>
+            <div class="stat-value">$24,500</div>
+            <div class="stat-label">إجمالي المبيعات</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-header">
+              <div class="stat-icon green">
+                <i class="fas fa-user-plus"></i>
+              </div>
+              <div class="stat-change positive">
+                <i class="fas fa-arrow-up"></i> 8.3%
+              </div>
+            </div>
+            <div class="stat-value">1,248</div>
+            <div class="stat-label">عملاء جدد</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-header">
+              <div class="stat-icon yellow">
+                <i class="fas fa-shopping-cart"></i>
+              </div>
+              <div class="stat-change negative">
+                <i class="fas fa-arrow-down"></i> 3.1%
+              </div>
+            </div>
+            <div class="stat-value">856</div>
+            <div class="stat-label">الطلبات النشطة</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-header">
+              <div class="stat-icon red"><i class="fas fa-chart-pie"></i></div>
+              <div class="stat-change positive">
+                <i class="fas fa-arrow-up"></i> 15.7%
+              </div>
+            </div>
+            <div class="stat-value">$8,420</div>
+            <div class="stat-label">عمولات الوسطاء</div>
+          </div>
+        </div>
+
+        <div class="chart-container">
+          <div class="chart-header">
+            <h3>إحصائيات المبيعات</h3>
+            <div class="chart-filters">
+              <button class="filter-btn active">اليوم</button>
+              <button class="filter-btn">أسبوع</button>
+              <button class="filter-btn">شهر</button>
+              <button class="filter-btn">سنة</button>
+            </div>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="salesChart"></canvas>
+          </div>
+        </div>
+
+        <div class="data-table-container">
+          <div class="table-header">
+            <h3>المعاملات الأخيرة</h3>
+          </div>
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>رقم الطلب</th>
+                  <th>العميل</th>
+                  <th>الخدمة</th>
+                  <th>المبلغ</th>
+                  <th>التاريخ</th>
+                  <th>الحالة</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>#12345</td>
+                  <td>محمد أحمد</td>
+                  <td>زيادة متابعين إنستقرام</td>
+                  <td>$120</td>
+                  <td>2025-12-25</td>
+                  <td>
+                    <span class="status-badge pending">قيد الانتظار</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td>#12343</td>
+                  <td>عمر حسن</td>
+                  <td>تصميم لوجو</td>
+                  <td>$85</td>
+                  <td>2025-12-24</td>
+                  <td><span class="status-badge paid">مدفوع</span></td>
+                </tr>
+                <tr>
+                  <td>#12342</td>
+                  <td>فاطمة علي</td>
+                  <td>إدارة حسابات سوشيال</td>
+                  <td>$200</td>
+                  <td>2025-12-24</td>
+                  <td><span class="status-badge paid">مدفوع</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-content" id="followers-page">
+        <div class="page-title"></div>
+        <div class="services-grid"></div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
